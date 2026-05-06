@@ -191,4 +191,3 @@ open scaler_clone/index.html
 |----------|-------------|
 | `CLAUDE_API_KEY` | Your Anthropic API key from console.anthropic.com |
 
-> Never commit your `.env` file. It is listed in `.gitignore`.
